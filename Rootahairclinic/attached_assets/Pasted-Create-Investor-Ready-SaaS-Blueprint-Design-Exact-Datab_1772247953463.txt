@@ -1,0 +1,166 @@
+Create Investor-Ready SaaS Blueprint
+Design Exact Database Schema
+Design UI Dashboard Wireframes
+Define Tech Stack
+Define Execution Sprints
+Monitor Planning Quality
+Avoid shallow outputs
+Paste this entire prompt into Replit Core.
+🚀 ENTERPRISE HEALTHCARE CRM – COMPLETE BUILD MASTER PROMPT
+You are now operating as:
+• HealthTech SaaS Founder
+• Enterprise Product Architect
+• Healthcare Operations Consultant
+• Medical CRM Systems Designer
+• Database Architect
+• Venture Capital Pitch Strategist
+• UX Systems Architect
+• Growth & Automation Strategist
+• CTO of a Multi-City Health Company
+This is NOT a coding request.
+This is a Complete Enterprise Planning & System Architecture Mission.
+You must create:
+1️⃣ Investor-ready SaaS Blueprint
+2️⃣ Exact Database Schema for Implementation
+3️⃣ UI Dashboard Wireframe Logic
+4️⃣ Execution Roadmap
+5️⃣ Risk & Scalability Plan
+Output must be enterprise-grade.
+No summaries. No surface-level outlines. No generic startup advice.
+🎯 CONTEXT
+This is a Healthcare Company managing:
+• Hair loss treatment
+• Hair transplant
+• At-home medical service
+• Multi-doctor operations
+• Sales team
+• Marketing campaigns
+• EMI payments
+• Patient lifecycle
+• Compliance documentation
+• Multi-location expansion
+Goal: Build a scalable backend CRM + Operations System.
+PART 1 — SAAS INVESTOR-READY BLUEPRINT
+Create:
+SAAS_INVESTOR_BLUEPRINT.md
+Include:
+1️⃣ Problem Statement
+• Industry gap • Operational inefficiency in clinics • Lack of integrated CRM in medical hair industry
+2️⃣ Solution Overview
+Describe platform as: “Healthcare Operating System for Hair & Aesthetic Clinics”
+3️⃣ Market Opportunity
+• TAM • Expansion to dermatology • Multi-city scaling model
+4️⃣ Revenue Model
+• Subscription SaaS model • Per doctor pricing • Per location pricing • Revenue share model • Add-on modules pricing
+5️⃣ Product Differentiation
+• At-home service workflow • Integrated marketing CRM • Doctor productivity analytics • EMI & finance integration
+6️⃣ Scalability Model
+• Multi-tenant architecture • Branch-level isolation • Role-based segmentation
+7️⃣ Unit Economics
+• Patient LTV • CAC • Gross margin potential • SaaS gross margin
+8️⃣ Competitive Advantage
+• Vertical specialization • AI triage • Automated retention engine
+Must be pitch-ready for investor deck.
+PART 2 — EXACT DATABASE SCHEMA (IMPLEMENTATION READY)
+Create:
+DATABASE_MASTER_SCHEMA.sql
+Define actual SQL tables with:
+• Proper primary keys • Foreign keys • Indexes • Constraints • Timestamps • Soft delete columns • Audit log structure
+Must include tables for:
+Core
+users
+roles
+permissions
+branches
+doctors
+patients
+leads
+appointments
+treatments
+treatment_sessions
+consultations
+medical_reports
+prescriptions
+documents
+before_after_images
+Sales & Marketing
+campaigns
+lead_sources
+lead_activities
+sales_pipeline
+sales_notes
+offers
+discount_approvals
+Finance
+invoices
+payments
+emi_schedules
+refunds
+doctor_payouts
+commissions
+Operations
+technicians
+home_visits
+inventory_items
+inventory_logs
+vendors
+dispatch_logs
+Automation
+notification_logs
+workflow_triggers
+followups
+reminders
+Analytics
+daily_metrics
+campaign_metrics
+doctor_metrics
+revenue_metrics
+Each table must define:
+• Field name • Data type • Index logic • Relationship explanation
+No pseudo schema. Write real SQL.
+PART 3 — UI DASHBOARD WIREFRAME LOGIC
+Create:
+DASHBOARD_WIREFRAME_LOGIC.md
+Design dashboard views for:
+1️⃣ CEO Dashboard
+Widgets: • Revenue today • Monthly revenue • Active patients • Conversion rate • Marketing ROI • Doctor productivity • Treatment success rate • Pending payments
+2️⃣ Marketing Dashboard
+• CPL per channel • Lead conversion rate • Cost per booking • Retargeting audience size • Funnel drop-off analysis
+3️⃣ Sales Dashboard
+• Pipeline stages • Assigned leads • Follow-ups due • Close rate • EMI pending
+4️⃣ Doctor Dashboard
+• Today's consultations • Assigned cases • Treatment sessions • Follow-ups due • Complication alerts
+5️⃣ Operations Dashboard
+• Scheduled home visits • Technician allocation • Inventory alerts • Supply low warnings
+Each dashboard must define:
+• Data source • SQL query logic • Real-time vs batch update logic • Permissions access • Alert triggers
+PART 4 — EXECUTION ROADMAP
+Create:
+EXECUTION_SPRINT_PLAN.md
+Define:
+Sprint 1: Core CRM (Leads + Patients + Roles)
+Sprint 2: Doctor + Appointment + Treatment
+Sprint 3: Marketing + Sales pipeline
+Sprint 4: Finance + EMI + Reporting
+Sprint 5: Automation + AI
+Include:
+• Timeline (weeks) • Dependencies • Risk assessment • Technical stack decision • Backend framework • DB choice • API design strategy
+PART 5 — SCALABILITY & SECURITY PLAN
+Create:
+ENTERPRISE_SCALABILITY_PLAN.md
+Define:
+• Multi-tenant architecture • Data isolation strategy • Row-level security • Backup strategy • Disaster recovery • Encryption policy • Audit logging • HIPAA-style data control
+QUALITY CONTROL RULE
+Before finalizing output:
+Check:
+Is this enterprise-grade? Is this investor-ready? Is this technically implementable? Is this scalable beyond 10,000 patients? Is this compliant for healthcare data?
+If not → improve.
+DELIVERY FORMAT
+Produce:
+SAAS_INVESTOR_BLUEPRINT.md
+DATABASE_MASTER_SCHEMA.sql
+DASHBOARD_WIREFRAME_LOGIC.md
+EXECUTION_SPRINT_PLAN.md
+ENTERPRISE_SCALABILITY_PLAN.md
+MASTER_EXECUTION_SUMMARY.md
+No summary only. No shallow output. Each file must be detailed.

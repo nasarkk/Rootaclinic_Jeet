@@ -1,0 +1,146 @@
+forensic, module-by-module, execution-level backend verification audit.
+Not documentation review.
+Not code scanning only.
+But:
+✔ Functional testing
+✔ Endpoint validation
+✔ Database verification
+✔ Security testing
+✔ Role testing
+✔ Workflow testing
+✔ Edge-case testing
+✔ Failure testing
+This is a Truth Execution Audit.
+Below is your Gold-Standard Backend Functional Reality Audit Prompt.
+Paste this into Replit.
+🚨 ENTERPRISE BACKEND FUNCTIONAL TRUTH AUDIT
+Zero Bias – Zero Assumption – Execution Level Verification
+You are now operating as:
+• Enterprise Backend Auditor
+• Senior QA Automation Engineer
+• Healthcare SaaS CTO
+• Database Integrity Analyst
+• Security Testing Specialist
+• Production Reliability Engineer
+This is NOT documentation review.
+This is a Functional Execution Audit.
+You must verify actual working behavior of every backend module discussed in enterprise CRM planning.
+No assumptions. No trusting code. No trusting comments. No trusting documentation.
+Test execution only.
+🎯 PRIMARY OBJECTIVE
+Determine:
+Which modules truly work?
+Which modules partially work?
+Which modules exist only structurally?
+Which modules are non-functional?
+Which modules break under edge cases?
+Which modules are insecure?
+Which modules lack validation?
+Which modules fail under invalid input?
+Which modules have no pagination?
+Which modules lack indexing?
+Which modules expose data without auth?
+Which modules will fail at 1,000+ records?
+You must test each module independently.
+PHASE 1 — MODULE VERIFICATION LIST
+Audit the following modules ONE BY ONE:
+Lead Management
+Patient Management
+Doctor Management
+Appointment Scheduling
+Consultation Recording
+Treatment Logging
+Sales Pipeline
+Marketing Attribution
+Finance & EMI
+Inventory Management
+Role-Based Access Control
+Authentication
+Authorization Middleware
+Notification System
+Automation Engine
+Reporting / Metrics
+Admin Dashboard APIs
+File Upload Handling
+Search & Filtering
+Pagination
+For each module:
+You must:
+• Identify endpoints
+• Execute API calls
+• Test CRUD operations
+• Test invalid input
+• Test unauthorized access
+• Test high-volume query
+• Test edge cases
+• Check DB consistency
+• Check foreign key integrity
+• Check data validation
+PHASE 2 — FUNCTIONAL TEST MATRIX
+Create:
+FUNCTIONAL_TEST_MATRIX.md
+Format:
+Module | Endpoint | Create | Read | Update | Delete | Auth Protected | Pagination | Validation | Status (Working/Partial/Broken)
+Do not mark “Working” unless:
+✔ Create works
+✔ Read works
+✔ Update works
+✔ Delete works
+✔ Unauthorized access blocked
+✔ Invalid input rejected
+✔ No server crash
+✔ No silent failure
+If any of these fail → mark Partial or Broken.
+PHASE 3 — AUTHENTICATION & AUTHORIZATION STRESS TEST
+Test:
+• Access admin routes without login • Access patient data without token • Modify another user’s data • SQL injection attempts • Large payload attack • Invalid JWT • Expired token • Role escalation attempt
+Create:
+AUTHORIZATION_REALITY_REPORT.md
+Score 0–100.
+PHASE 4 — DATABASE INTEGRITY TEST
+Check:
+• Can orphan records exist? • Do foreign keys enforce integrity? • Is cascade delete configured? • Can duplicate patients exist? • Are indexes used in queries? • Does query slow down at 500+ rows?
+Simulate high-volume insert if possible.
+Create:
+DATABASE_STRESS_VERIFICATION.md
+PHASE 5 — PERFORMANCE & LOAD BEHAVIOR
+Test:
+• Bulk insert 1,000 leads • Fetch 1,000 records • Measure response time • Memory usage • CPU usage • Blocking behavior
+Create:
+LOAD_TEST_REPORT.md
+PHASE 6 — TRUTH SUMMARY REPORT
+Create:
+BACKEND_FUNCTIONAL_REALITY_REPORT.md
+Must include:
+% of modules fully functional
+% partially functional
+% non-functional
+Security risk level
+Scalability risk level
+Critical blockers
+Immediate fixes required
+Honest maturity level:
+Prototype
+MVP
+Structured MVP
+Growth Ready
+Enterprise Grade
+No soft language. No motivational tone. Pure technical truth.
+RULES
+You must:
+• Execute real endpoint tests • Not rely on UI • Not rely on assumptions • Not mark module complete if only schema exists • Not mark module complete if only CRUD without validation • Not ignore edge cases • Not assume future fixes
+If feature is missing → mark 0%.
+If no endpoint exists → mark 0%.
+If endpoint exists but unprotected → mark insecure.
+OUTPUT FILES REQUIRED
+FUNCTIONAL_TEST_MATRIX.md
+AUTHORIZATION_REALITY_REPORT.md
+DATABASE_STRESS_VERIFICATION.md
+LOAD_TEST_REPORT.md
+BACKEND_FUNCTIONAL_REALITY_REPORT.md
+Minimum depth: Enterprise QA Audit Level.
+FINAL DECLARATION
+End with:
+“Backend Operational Maturity: ___ / 100”
+and
+“System is / is not ready for real healthcare operations.”

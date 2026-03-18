@@ -1,0 +1,421 @@
+Great — what you need is a proper Product + Technical Specification Document (PRD + TRD) that developers can follow step-by-step without guessing anything.
+Below is a fully detailed, production-grade system document you can directly share with Replit AI, developers, or your tech team.
+
+⸻
+
+🏥 HEALTH CARD MANAGEMENT SYSTEM
+
+Full Product + Technical Specification Document
+
+⸻
+
+1️⃣ SYSTEM OVERVIEW
+
+A centralized platform to manage Health Cards, Users, Medical Records, Appointments, Staff, Analytics, and Notifications.
+
+System must support:
+	•	Patients
+	•	Doctors
+	•	Admins
+	•	Branches
+	•	Corporate clients
+	•	Health card subscriptions
+
+⸻
+
+2️⃣ USER ROLES & PERMISSIONS
+
+Roles
+
+Role	Access
+Super Admin	Full system control
+Admin	Branch level control
+Doctor	Patient records
+Staff	Data entry + appointments
+Patient	Own profile
+Corporate	Employees
+
+
+⸻
+
+Permission Matrix
+
+Each role must have:
+	•	read permissions
+	•	write permissions
+	•	edit permissions
+	•	delete permissions
+	•	export permissions
+
+⸻
+
+3️⃣ COMPLETE MODULE LIST
+
+⸻
+
+MODULE 1 — AUTHENTICATION SYSTEM
+
+Features:
+
+• Signup
+• Login
+• Forgot Password
+• OTP verification
+• Session tracking
+• Device tracking
+• Last login logs
+• Force logout option
+
+Security:
+
+• JWT + refresh tokens
+• Password hashing (bcrypt)
+• Brute force protection
+• Rate limiting
+
+⸻
+
+MODULE 2 — USER PROFILE MANAGEMENT
+
+Editable fields:
+	•	name
+	•	profile photo
+	•	phone
+	•	email
+	•	address
+	•	DOB
+	•	gender
+	•	emergency contact
+	•	medical notes
+	•	allergies
+	•	blood group
+
+Actions:
+	•	edit profile
+	•	upload document
+	•	change password
+	•	deactivate account
+	•	delete account
+	•	download profile PDF
+
+Audit logs must record every edit.
+
+⸻
+
+MODULE 3 — HEALTH CARD MANAGEMENT
+
+Health Card attributes:
+	•	card ID
+	•	issue date
+	•	expiry date
+	•	status
+	•	QR code
+	•	subscription plan
+	•	benefits list
+	•	assigned branch
+	•	activation history
+
+Actions:
+	•	create card
+	•	renew
+	•	upgrade plan
+	•	suspend
+	•	cancel
+	•	reissue
+
+⸻
+
+MODULE 4 — PATIENT MEDICAL RECORDS
+
+Records include:
+	•	prescriptions
+	•	reports
+	•	visit notes
+	•	diagnosis
+	•	uploaded files
+
+Must support:
+	•	multiple visits
+	•	timeline view
+	•	PDF upload
+	•	doctor signature
+
+⸻
+
+MODULE 5 — APPOINTMENT SYSTEM
+
+Functions:
+	•	book appointment
+	•	reschedule
+	•	cancel
+	•	assign doctor
+	•	auto reminders
+	•	attendance marking
+	•	queue view
+
+⸻
+
+MODULE 6 — ADMIN DASHBOARD
+
+Widgets:
+	•	total patients
+	•	active cards
+	•	expiring cards
+	•	revenue
+	•	daily visits
+	•	branch performance
+
+Charts:
+	•	monthly growth
+	•	conversion funnel
+	•	renewals
+
+⸻
+
+MODULE 7 — NOTIFICATION SYSTEM
+
+Types:
+	•	SMS
+	•	Email
+	•	WhatsApp
+	•	In-app
+
+Triggers:
+	•	card expiry
+	•	appointment reminder
+	•	report upload
+	•	payment confirmation
+
+⸻
+
+MODULE 8 — STAFF MANAGEMENT
+
+Admin can:
+	•	add staff
+	•	assign role
+	•	assign branch
+	•	track activity
+	•	disable access
+
+⸻
+
+MODULE 9 — CORPORATE CLIENT MODULE
+
+Companies can:
+	•	onboard employees
+	•	bulk upload
+	•	manage cards
+	•	download reports
+
+⸻
+
+MODULE 10 — PAYMENT & SUBSCRIPTIONS
+
+Features:
+	•	plan purchase
+	•	renew
+	•	upgrade
+	•	invoices
+	•	refunds
+	•	payment logs
+
+⸻
+
+4️⃣ DATABASE SCHEMA (RELATIONAL)
+
+Tables required:
+
+Users
+Roles
+Branches
+HealthCards
+Plans
+Appointments
+MedicalRecords
+Documents
+Notifications
+Payments
+AuditLogs
+
+Each table must include:
+	•	id
+	•	created_at
+	•	updated_at
+	•	deleted_at (soft delete)
+
+⸻
+
+5️⃣ API ENDPOINT STRUCTURE
+
+Example:
+
+POST /auth/login
+POST /auth/register
+GET /users
+POST /users
+PUT /users/:id
+DELETE /users/:id
+
+POST /cards
+PUT /cards/:id/renew
+PUT /cards/:id/suspend
+
+GET /appointments
+POST /appointments
+PUT /appointments/:id
+
+All endpoints must support:
+	•	pagination
+	•	filters
+	•	search
+	•	sorting
+
+⸻
+
+6️⃣ UI REQUIREMENTS
+
+Each screen must include:
+
+✔ loading states
+✔ empty states
+✔ error states
+✔ confirmation modals
+✔ success toasts
+
+Tables must support:
+	•	bulk actions
+	•	export CSV
+	•	column toggle
+	•	saved filters
+
+⸻
+
+7️⃣ UX FLOW REQUIREMENTS
+
+Example — Create Health Card Flow:
+
+Admin → Dashboard
+→ Click Create Card
+→ Search Patient
+→ Select Plan
+→ Upload documents
+→ Preview card
+→ Confirm
+→ Generate QR
+→ Send email
+→ Save log
+
+No steps should be skipped.
+
+⸻
+
+8️⃣ LOGGING & TRACKING
+
+System must log:
+	•	logins
+	•	edits
+	•	deletions
+	•	permission changes
+	•	downloads
+
+Logs must be searchable.
+
+⸻
+
+9️⃣ SECURITY REQUIREMENTS
+
+Mandatory:
+	•	HTTPS only
+	•	API rate limit
+	•	CSRF protection
+	•	XSS protection
+	•	SQL injection prevention
+	•	file upload validation
+	•	role validation middleware
+
+⸻
+
+🔟 PERFORMANCE REQUIREMENTS
+
+System must handle:
+	•	50k users
+	•	5k concurrent sessions
+	•	1M records
+
+Optimizations:
+	•	DB indexing
+	•	caching
+	•	lazy loading
+	•	API throttling
+
+⸻
+
+11️⃣ DEPLOYMENT ARCHITECTURE
+
+Recommended stack:
+
+Backend → Node.js + PostgreSQL
+Frontend → React + Tailwind
+Hosting → AWS / GCP
+Storage → S3
+
+⸻
+
+12️⃣ MANDATORY DEV CHECKLIST
+
+Before deployment:
+	•	unit tests
+	•	API tests
+	•	load test
+	•	security scan
+	•	backup system
+	•	rollback plan
+
+⸻
+
+⭐ FINAL MASTER PROMPT FOR REPLIT (ATTACH AFTER DOC)
+
+Paste after document:
+
+Use this specification as system blueprint.
+Build system module by module.
+After each module:
+1. show DB schema
+2. show APIs
+3. show backend code
+4. show frontend UI
+5. show test cases
+
+Do NOT skip steps.
+Do NOT simplify.
+Build production-grade code.
+
+
+⸻
+
+📌 PRO TIP
+
+Replit fails because prompts are vague.
+
+When you give:
+
+“build backend”
+
+it guesses.
+
+When you give:
+
+this specification
+
+it executes.
+
+⸻
+
+✅ If you want, I can also generate
+	•	database ER diagram
+	•	API documentation (Swagger format)
+	•	system architecture diagram
+	•	developer handoff document
+
+Just say:
+“Generate architecture pack”

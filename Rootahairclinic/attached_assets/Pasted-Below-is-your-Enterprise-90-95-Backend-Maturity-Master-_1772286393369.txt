@@ -1,0 +1,210 @@
+Below is your Enterprise 90–95% Backend Maturity Master Plan
+This is not emotional.
+This is systematic.
+You will give this to Replit.
+🚀 ENTERPRISE HEALTHCARE BACKEND UPGRADE MASTER PLAN
+Target: 90–95% Operational Maturity
+🎯 TARGET DEFINITION
+90–95% Maturity means:
+✔ Secure
+✔ Authenticated
+✔ Role-restricted
+✔ Indexed
+✔ Paginated
+✔ Validated
+✔ Audited
+✔ Logged
+✔ Scalable
+✔ Multi-branch ready
+✔ Fail-safe
+✔ Recoverable
+✔ Compliant
+✔ Monitored
+🔥 PHASE 1 — CRITICAL SECURITY STABILIZATION (Score Jump: 26 → 50)
+1️⃣ Authentication System (Proper)
+Replace ADMIN_PASSWORD hack.
+Implement:
+Secure login endpoint
+Hashed passwords (bcrypt)
+JWT access tokens
+Refresh tokens
+Token expiry
+Role claims in token
+Logout / revoke support
+Add:
+Rate limit on login
+Lock account after 5 failed attempts
+2️⃣ Role-Based Access Control (RBAC)
+Roles:
+Super Admin
+Admin
+Doctor
+Sales
+Marketing
+Technician
+Finance
+Support
+Each route must have middleware:
+requireRole("admin")
+requireRole("doctor")
+No open endpoints.
+3️⃣ Data Protection
+Never log full request body
+Never log patient PII
+Encrypt sensitive columns (medical notes)
+Remove sequential ID exposure
+Use UUID for public identifiers
+🔥 PHASE 2 — DATABASE INTEGRITY & STRUCTURE (Score Jump: 50 → 65)
+4️⃣ Foreign Key Enforcement
+All relational tables must:
+Enforce FK constraints
+Use ON DELETE CASCADE or RESTRICT properly
+Prevent orphan records
+5️⃣ Uniqueness Constraints
+Enforce:
+Unique phone for leads
+Unique email for users
+Unique invoice number
+Unique branch code
+6️⃣ Index Strategy
+Add indexes on:
+patient_id
+doctor_id
+branch_id
+created_at
+status
+campaign_id
+Composite indexes where needed.
+7️⃣ Soft Delete Standardization
+All core tables must have:
+deleted_at TIMESTAMP NULL
+Never hard delete medical data.
+🔥 PHASE 3 — VALIDATION & DATA SANITY (Score Jump: 65 → 75)
+Implement centralized validation layer:
+Age range 0–120
+Rating 1–5
+Phone regex
+Email validation
+Required fields
+Max field length
+Prevent script injection
+Sanitize HTML inputs
+Use:
+Zod / Joi validation
+Schema-based validation
+Global error handler
+Reject bad data.
+🔥 PHASE 4 — PERFORMANCE & SCALABILITY (Score Jump: 75 → 85)
+8️⃣ Pagination Everywhere
+Every list endpoint:
+?page=1&limit=20
+No unlimited queries.
+9️⃣ Query Optimization
+Avoid SELECT *
+Return only required fields
+Add projection filtering
+Add DB connection pooling
+🔟 Caching Layer
+Add:
+Redis caching for dashboards
+Cached campaign metrics
+Cached doctor metrics
+11️⃣ Background Jobs
+Implement job queue:
+Email sending
+Reminder notifications
+Report generation
+Heavy analytics
+Use:
+BullMQ / similar
+🔥 PHASE 5 — OPERATIONAL AUTOMATION (Score Jump: 85 → 92)
+12️⃣ Workflow Engine
+Automate:
+Lead follow-up reminders
+EMI reminders
+Missed appointment alert
+Referral reward
+Doctor assignment balancing
+13️⃣ Audit Trail
+Track:
+Who changed what
+Before/after values
+Timestamp
+IP address
+Store in audit_logs table.
+14️⃣ Monitoring & Observability
+Add:
+Request logging (structured)
+Error logging (Sentry style)
+DB slow query logging
+Uptime monitoring
+Health endpoint
+🔥 PHASE 6 — ENTERPRISE GRADE POLISH (Score Jump: 92 → 95)
+15️⃣ Multi-Tenant Readiness
+Add:
+branch_id in all tables
+Data isolation by branch
+Row-level filtering
+16️⃣ Data Backup & Restore Plan
+Daily automated backups
+Restore simulation
+Backup retention policy
+17️⃣ Compliance Layer
+Consent storage
+Medical record versioning
+Data export on request
+Data deletion request support
+📊 TARGET SCORING FRAMEWORK
+Category | Target
+Architecture | 9/10
+Security | 9/10
+Database Integrity | 9/10
+Validation | 9/10
+Scalability | 8.5/10
+Automation | 8.5/10
+Compliance | 8/10
+Monitoring | 8.5/10
+Overall Target: 90–95%
+🚀 MASTER EXECUTION PROMPT FOR REPLIT
+Paste this to Replit:
+You are now executing Enterprise Backend Hardening Phase.
+Current maturity: 26/100
+Target maturity: 90+
+You must:
+Replace weak authentication with full JWT + RBAC.
+Enforce foreign key constraints.
+Add uniqueness constraints.
+Implement centralized validation.
+Add pagination to all list endpoints.
+Add indexing strategy.
+Add audit logging.
+Implement job queue for async tasks.
+Implement caching for dashboard metrics.
+Add branch-level data isolation.
+Add structured logging.
+Add monitoring hooks.
+Remove all insecure endpoints.
+Prevent orphan record creation.
+Document every change in UPGRADE_LOG.md.
+After each phase:
+Re-run functional tests
+Recalculate maturity score
+Document improvement
+No feature expansion allowed.
+Only structural hardening.
+Deliver:
+HARDENING_PROGRESS_REPORT.md
+Until maturity >= 90.
+🧠 IMPORTANT
+Do NOT try to jump from 26 → 95 in one go.
+Do:
+26 → 50
+50 → 65
+65 → 75
+75 → 85
+85 → 92
+Stepwise.
+💬 Final Truth
+You don’t have a bad system.
+You have a strong foundation without enterprise governance.
+That’s fixable.

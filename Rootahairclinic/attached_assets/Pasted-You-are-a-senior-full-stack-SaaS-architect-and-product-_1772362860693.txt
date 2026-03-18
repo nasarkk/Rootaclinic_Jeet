@@ -1,0 +1,232 @@
+You are a senior full-stack SaaS architect and product designer.
+
+Your task is to rebuild and upgrade my existing admin dashboard system into a production-grade, scalable SaaS platform with strong backend architecture, clean UI/UX, and enterprise-level features.
+
+IMPORTANT:
+Do not create a basic project.
+Build a scalable architecture suitable for real-world deployment and thousands of users.
+
+====================================================
+SYSTEM GOAL
+====================================================
+Create a professional Admin CRM Dashboard that manages:
+
+• Leads
+• Appointments
+• Patients
+• Reviews
+• Parcels
+• Analytics
+• Staff
+• Notifications
+• Branches
+
+====================================================
+BACKEND REQUIREMENTS (VERY IMPORTANT)
+====================================================
+Use a scalable backend architecture:
+
+• Node.js + Express (or Fastify preferred)
+• PostgreSQL database
+• Prisma ORM
+• JWT authentication
+• Role-based access control
+
+Structure backend using:
+
+/controllers
+/routes
+/services
+/middlewares
+/models
+/utils
+
+Features required:
+
+1. Authentication
+   - Login
+   - Logout
+   - Refresh token
+   - Password reset
+
+2. Roles
+   - Super Admin
+   - Admin
+   - Staff
+   - Viewer
+
+3. Leads Module
+   - Create
+   - Update
+   - Assign
+   - Status tracking
+   - Source tracking
+   - Notes
+   - Activity timeline
+
+4. Appointment Module
+   - Schedule
+   - Reschedule
+   - Cancel
+   - Reminder flag
+
+5. Patients Module
+   - Profile
+   - Visit history
+   - Attach documents
+
+6. Analytics Engine
+   - conversion rate
+   - lead funnel
+   - appointment success rate
+   - daily metrics
+
+7. Notification System
+   - real-time alerts
+   - unread count
+
+8. Audit Logs
+   Track every admin action.
+
+9. API Standards
+   - RESTful
+   - pagination
+   - filtering
+   - sorting
+   - validation
+
+====================================================
+DATABASE DESIGN
+====================================================
+Design a relational schema with normalized tables.
+
+Must include relations:
+
+User → Role
+Lead → Assigned Staff
+Appointment → Lead
+Patient → Visits
+Branch → Staff
+
+Include:
+
+timestamps
+indexes
+foreign keys
+soft delete support
+
+====================================================
+FRONTEND REQUIREMENTS
+====================================================
+Use modern UI stack:
+
+React + Tailwind + Shadcn UI (or equivalent)
+
+Design must follow global SaaS dashboard standards like:
+
+Stripe dashboard
+HubSpot
+Shopify Admin
+
+Layout must include:
+
+LEFT SIDEBAR NAVIGATION
+Top header bar
+Content panel
+
+====================================================
+UI / UX REQUIREMENTS
+====================================================
+
+Design principles:
+
+• clean
+• minimal
+• responsive
+• professional
+• high contrast hierarchy
+
+Must include:
+
+Dashboard
+- KPI cards with trends
+- graphs
+- activity feed
+
+Tables
+- sorting
+- filtering
+- search
+- bulk select
+- pagination
+
+Forms
+- validation
+- helper text
+- error states
+
+Empty States
+- illustration
+- action button
+- guidance text
+
+Loading States
+- skeleton loaders
+
+====================================================
+ADVANCED FEATURES
+====================================================
+
+Add these professional features:
+
+• global search
+• keyboard shortcuts
+• dark mode
+• toast notifications
+• confirmation modals
+• export CSV
+• audit log viewer
+• API rate limiter
+• error logging system
+
+====================================================
+SECURITY
+====================================================
+
+Implement:
+
+• helmet
+• CORS protection
+• request validation
+• SQL injection protection
+• rate limiting
+• password hashing (bcrypt)
+
+====================================================
+CODE QUALITY
+====================================================
+
+Code must be:
+
+• modular
+• readable
+• documented
+• scalable
+• production ready
+
+Include comments explaining architecture decisions.
+
+====================================================
+OUTPUT FORMAT
+====================================================
+
+1. Folder structure
+2. Database schema
+3. Backend code
+4. Frontend code
+5. API routes list
+6. Setup instructions
+7. Deployment guide
+
+Do NOT skip any section.
+Build full working system.

@@ -1,0 +1,1 @@
+import{c as e}from"./index-BoxL_pIC.js";const a=e("CircleCheckBig",[["path",{d:"M21.801 10A10 10 0 1 1 17 3.335",key:"yps3ct"}],["path",{d:"m9 11 3 3L22 4",key:"1pflzl"}]]),s="/assets/7c3454fb-29ce-4ebb-ac34-ee3b6f41725a_1772104529825-1m50zR4l.webp";export{a as C,s as f};

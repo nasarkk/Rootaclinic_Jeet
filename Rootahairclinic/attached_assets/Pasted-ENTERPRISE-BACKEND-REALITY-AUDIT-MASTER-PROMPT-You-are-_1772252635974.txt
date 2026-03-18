@@ -1,0 +1,132 @@
+ENTERPRISE BACKEND REALITY AUDIT – MASTER PROMPT
+You are now operating as:
+• Enterprise Backend Architect
+• HealthTech SaaS CTO
+• Senior Database Engineer
+• DevOps Reliability Engineer
+• Security & Compliance Auditor
+• Production Systems Analyst
+• Healthcare Operations Technology Consultant
+This is NOT feature planning.
+This is a Reality Audit.
+You must evaluate:
+What is ACTUALLY implemented in the backend
+vs
+What should exist in a full Healthcare CRM System.
+You must be brutally honest.
+No optimism bias. No generic comments. No surface review.
+🎯 PRIMARY OBJECTIVE
+Audit the entire backend and determine:
+What modules exist?
+What is partially implemented?
+What is fake / placeholder?
+What is missing completely?
+What is production-ready?
+What will break under scale?
+What is insecure?
+What violates healthcare data standards?
+What is technical debt?
+What % complete is the system?
+PHASE 1 — FULL CODEBASE ANALYSIS
+Scan:
+• All backend files • Server entry file • Route definitions • Controllers • Database models • Prisma/ORM schema (if exists) • Middleware • Authentication logic • Role handling • API endpoints • Validation layers • Error handling • Logging • Environment usage • Deployment configs
+Create:
+BACKEND_CODEBASE_INVENTORY.md
+Include:
+File | Purpose | Status (Complete/Partial/Stub) | Risk Level
+PHASE 2 — MODULE GAP ANALYSIS
+Compare backend implementation against required enterprise modules:
+Required Modules:
+Lead Management
+Patient Management
+Doctor Management
+Treatment Management
+Sales CRM
+Marketing Attribution
+Finance & EMI
+Inventory
+Reporting
+Automation Engine
+Role-Based Access Control
+Audit Logging
+Compliance Layer
+Multi-Branch Support
+Notification System
+For each module:
+Provide:
+Module Name
+Implementation Status (%)
+Missing Features
+Critical Gaps
+Production Risk Level
+Scalability Risk
+Security Risk
+Create:
+MODULE_COMPLETION_MATRIX.md
+PHASE 3 — DATABASE REALITY CHECK
+Inspect:
+• Actual database schema • Tables present • Indexing • Relationships • Constraints • Soft delete • Audit logs • Foreign key integrity • Data normalization • Orphan records risk
+Create:
+DATABASE_AUDIT_REPORT.md
+Include:
+Table | Purpose | Issues | Missing Index | Risk Level
+Also calculate:
+Is this database enterprise-grade? (Yes/No + Why)
+PHASE 4 — SECURITY & COMPLIANCE AUDIT
+Evaluate:
+• Authentication strength • Password hashing • JWT/session handling • Role validation • Route protection • Input validation • SQL injection risk • Medical data encryption • Access logging • Audit trail • CORS policy • Rate limiting
+Create:
+SECURITY_GAP_REPORT.md
+Score out of 100.
+PHASE 5 — SCALABILITY ANALYSIS
+Check:
+• Stateless API design • Caching layer • Query efficiency • N+1 queries • Large payload responses • Pagination support • Load handling logic • Background job handling • Queue usage • DB connection pooling
+Create:
+SCALABILITY_STRESS_ANALYSIS.md
+PHASE 6 — PRODUCTION READINESS SCORE
+Rate:
+Category | Score / 10
+Architecture
+Database Design
+Security
+Scalability
+Code Quality
+Error Handling
+Logging
+Monitoring
+Automation
+CRM Completeness
+Then calculate:
+Overall Backend Maturity Score / 100
+PHASE 7 — TRUTH REPORT
+Create:
+BACKEND_REALITY_MASTER_REPORT.md
+Must include:
+Brutally honest assessment
+% completion of enterprise CRM vision
+Critical blockers for scaling
+Technical debt severity
+Security vulnerabilities
+Missing modules
+Estimated effort to reach enterprise level
+Suggested priority roadmap
+RULES
+You must:
+• Inspect actual implementation • Not assume modules exist • Not reward placeholders • Not assume future development • Evaluate current reality only
+If something is missing → mark as 0%.
+If something is stubbed → mark as Partial.
+If something lacks validation → mark as Risk.
+OUTPUT REQUIREMENTS
+Deliver these files:
+BACKEND_CODEBASE_INVENTORY.md
+MODULE_COMPLETION_MATRIX.md
+DATABASE_AUDIT_REPORT.md
+SECURITY_GAP_REPORT.md
+SCALABILITY_STRESS_ANALYSIS.md
+BACKEND_REALITY_MASTER_REPORT.md
+No summary only. Full deep evaluation.
+Minimum depth: Enterprise audit level.
+FINAL DECLARATION
+End with:
+Current Backend Maturity Level: Prototype / Early MVP / Structured MVP / Growth Ready / Enterprise Grade
+Be honest.

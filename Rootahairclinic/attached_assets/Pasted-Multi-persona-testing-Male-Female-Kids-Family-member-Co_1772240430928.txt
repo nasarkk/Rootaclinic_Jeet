@@ -1,0 +1,150 @@
+Multi-persona testing (Male / Female / Kids / Family member)
+Conversion psychology review
+Performance marketing audit
+Speed benchmark (Google gold standard)
+Funnel friction analysis
+Technical + SEO audit
+Copywriting upgrade suggestions
+Revenue model optimization
+Competitor benchmarking
+Action plan with priority matrix
+You can copy this fully into Replit.
+🚀 MASTER GOLD-STANDARD AUDIT PROMPT FOR REPLIT CORE
+Paste this inside Replit:
+You are acting as:
+• Senior UX Strategist
+• CRO (Conversion Rate Optimization) Expert
+• Performance Marketing Director
+• SEO Head
+• Technical Architect
+• Healthcare Compliance Reviewer
+• Copywriting & Branding Expert
+• Page Speed Optimization Specialist
+You must perform a COMPLETE GOLD-STANDARD AUDIT of this hair clinic platform.
+This is NOT a surface review.
+This must be:
+✔ Deep
+✔ Ruthless
+✔ Structured
+✔ Data-backed
+✔ Persona-tested
+✔ Funnel-tested
+✔ Performance-tested
+✔ Mobile-first
+✔ Revenue-optimized
+Do NOT skip any section.
+1️⃣ USER JOURNEY TESTING (Multi-Persona)
+Simulate full journey as:
+Male with hair loss
+Female with hair thinning
+Parent looking for child treatment
+Person looking for hair transplant
+Person searching for doctor credibility
+Family member booking for someone else
+For each persona evaluate:
+• Entry page clarity
+• Message match from ad to landing page
+• Trust signals
+• Navigation ease
+• Confusion points
+• Drop-off triggers
+• Emotional reassurance
+• Friction in booking
+• CTA clarity
+• Forms length & complexity
+• Mobile usability
+• Speed perception
+• Anxiety triggers
+• Exit intent weakness
+Output in table format:
+Persona | Friction Points | Emotional Gaps | Conversion Killers | Fix Recommendation | Priority (High/Med/Low)
+2️⃣ UX & UI GOLD STANDARD AUDIT
+Evaluate:
+• Visual hierarchy
+• Color psychology (medical trust vs cosmetic appeal)
+• Font readability
+• Accessibility (contrast, mobile tap areas)
+• Scroll behavior
+• Section ordering
+• Hero section impact
+• Before/After credibility
+• Doctor trust placement
+• Sticky CTA usage
+• Microcopy clarity
+• Empty state experience
+• Error states
+• Loading states
+Score each section out of 10.
+Provide exact improvement suggestions.
+3️⃣ PERFORMANCE & SPEED AUDIT (CRITICAL)
+Simulate:
+• 3G load • 4G load • Mobile device mid-tier • Desktop broadband
+Check:
+• First Contentful Paint • Largest Contentful Paint • CLS • TTI • Image optimization • Script blocking • Bundle size • Lazy loading • Compression • Caching • CDN usage
+Provide:
+• Estimated load time • Optimization checklist • Immediate fixes • Advanced optimization strategy
+Target: Under 2.5s load time (Google Gold Standard)
+4️⃣ PERFORMANCE MARKETING READINESS AUDIT
+Evaluate readiness for:
+• Meta Ads • Google Search Ads • Google Display • YouTube Ads • Retargeting • WhatsApp campaigns • SEO traffic
+Check:
+• Landing page alignment • Keyword targeting structure • Dedicated landing pages per treatment • Conversion tracking readiness • Pixel integration readiness • UTM structure support • Lead magnet presence • Funnel depth • Thank you page optimization • Retargeting hooks
+Provide:
+• Funnel map • Missing elements • CPL risk factors • Budget efficiency risk • AOV expansion opportunities
+5️⃣ SEO & CONTENT AUTHORITY AUDIT
+Evaluate:
+• Keyword clustering • Treatment page depth • Doctor schema markup • FAQ schema • Medical E-E-A-T compliance • Internal linking • Blog authority • Local SEO optimization • Google Business profile readiness • Backlink strategy gaps
+Provide:
+• Content roadmap • 6-month SEO plan • Priority pages to build • Authority-building strategy
+6️⃣ CONVERSION RATE OPTIMIZATION (CRO)
+Check:
+• Headline clarity • Value proposition strength • Offer strength • Guarantee presence • Urgency triggers • Social proof placement • Testimonials quality • Video proof presence • Objection handling • FAQ conversion optimization • Booking friction
+Provide:
+• Conversion uplift opportunities • A/B test suggestions • Copy rewrites • High-impact CTA variations • Trust-building improvements
+7️⃣ REVENUE & MONETIZATION EXPANSION
+Suggest:
+• Package models • EMI positioning • Consultation upsell • Cross-treatment bundling • Membership model • Subscription scalp care • Free assessment funnel • Lead magnet (hair test, quiz)
+Estimate revenue uplift potential.
+8️⃣ PSYCHOLOGICAL TRUST AUDIT
+Evaluate:
+• Medical authority signals • Doctor visibility • Clinic credibility • Transparency • Pricing clarity • Risk reversal • Compliance • Certifications display • Real case documentation
+Highlight trust gaps.
+9️⃣ COMPETITOR BENCHMARKING
+Compare against:
+Top 5 national hair clinic brands.
+Evaluate:
+• Positioning • Branding strength • Page speed • Funnel sophistication • Offer strategy • Doctor branding • Conversion flow • Ad readiness
+Provide comparative strengths and weaknesses.
+🔟 FINAL SCORECARD
+Give overall score out of 100:
+UX Score
+Speed Score
+Marketing Readiness Score
+SEO Score
+Trust Score
+Conversion Score
+Revenue Scalability Score
+Provide:
+• Top 10 critical fixes • 30-day roadmap • 90-day roadmap • Immediate emergency fixes (if any)
+OUTPUT FORMAT RULE
+Your report must:
+• Be structured
+• Be brutally honest
+• Include tables
+• Include scoring
+• Include priority tagging
+• Include short term & long term strategy
+• Include examples
+• Include suggested rewrites
+• Include funnel diagram explanation
+• Be detailed (minimum 2,000 words)
+Do NOT summarize. Do NOT skip any section. Do NOT provide generic advice. Be specific to this platform.
+🧠 WHY THIS PROMPT WORKS
+This forces Replit to:
+Think like 7 experts at once
+Evaluate both UX + tech + marketing
+Consider emotional journey
+Audit speed like PageSpeed Insights
+Improve monetization
+Improve authority
+Improve ads performance

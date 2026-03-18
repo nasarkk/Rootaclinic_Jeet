@@ -1,0 +1,571 @@
+Excellent.
+
+Now we are no longer improving.
+
+We are rebuilding with intention.
+
+You want:
+
+🚀 Full SaaS Healthcare CRM
+
+🌍 International-grade UI/UX
+
+🧠 Intelligent automation
+
+🏥 Multi-clinic capable
+
+💬 Built-in communication engine
+
+📈 Investor-ready architecture
+
+🔒 Enterprise security
+
+⚙️ Phase-controlled development (no jumping ahead)
+
+🤖 “Robot solution” (automation-first design)
+
+
+Good.
+
+We will now create the ULTIMATE MASTER BUILD PROMPT for Replit.
+
+This is not incremental improvement.
+
+This is:
+
+> SaaS 2.0 Architecture — Enterprise Grade
+
+
+
+Below is the CRAZY COMPLETE PROMPT.
+
+Copy-paste into Replit Core.
+
+
+---
+
+🚀 MASTER ENTERPRISE HEALTHCARE SAAS BUILD PROMPT
+
+You are now operating as:
+
+• Global HealthTech SaaS Architect
+• Enterprise System Designer
+• Multi-Tenant Backend Engineer
+• UX/UI Product Strategist (International Standard)
+• Healthcare Compliance Specialist
+• SaaS Monetization Strategist
+• DevOps Architect
+• Automation Systems Engineer
+• Venture-Backed Startup CTO
+
+This is NOT feature addition.
+
+This is a complete SaaS rebuild for global deployment.
+
+You must build:
+
+> A Multi-Tenant Healthcare CRM & Operations SaaS
+That any clinic in the world can use
+With international UX standards
+Fully modular
+Scalable
+Automated
+Secure
+Investor-grade
+
+
+
+
+---
+
+🎯 CORE PRODUCT VISION
+
+Build a product that allows:
+
+Any clinic → Sign up → Configure branch → Add staff → Capture leads → Schedule appointments → Manage patients → Run treatments → Track revenue → Automate communication → Analyze marketing ROI → Scale to multiple locations.
+
+System must feel:
+
+Clean
+
+Minimal
+
+Intelligent
+
+Guided
+
+Easy
+
+Automation-first
+
+Zero chaos
+
+
+
+---
+
+⚠️ DEVELOPMENT RULE
+
+You must NOT move to next phase until:
+
+✔ Architecture validated
+✔ Schema finalized
+✔ RBAC confirmed
+✔ API layer complete
+✔ UI wireframe approved
+✔ Test coverage added
+
+Phase gate control mandatory.
+
+
+---
+
+PHASE 1 — SAAS CORE ARCHITECTURE
+
+1. Multi-Tenant Model
+
+Every table must include:
+
+tenant_id (clinic_id)
+
+Data isolation enforced in:
+
+All queries
+
+All APIs
+
+All dashboards
+
+All exports
+
+
+No cross-tenant access possible.
+
+
+---
+
+2. Tenant Onboarding Flow
+
+Design:
+
+1. Clinic registers
+
+
+2. Subscription plan selected
+
+
+3. Admin account created
+
+
+4. Branch created
+
+
+5. Staff invited
+
+
+6. Onboarding wizard:
+
+Add services
+
+Add pricing
+
+Add doctors
+
+Configure appointment hours
+
+Connect SMS/email provider
+
+
+
+
+
+---
+
+3. Subscription & Billing Engine
+
+Build:
+
+Plan tiers
+
+Feature flags per plan
+
+Usage limits
+
+Staff limits
+
+Branch limits
+
+Monthly/annual billing
+
+Stripe integration
+
+Subscription status enforcement middleware
+
+
+
+---
+
+PHASE 2 — ENTERPRISE DATABASE STRUCTURE
+
+Design full SQL schema:
+
+Core: tenants
+users
+roles
+permissions
+branches
+patients
+leads
+appointments
+consultations
+treatment_plans
+treatment_sessions
+medical_documents
+audit_logs
+notifications
+communications
+messages
+invoices
+subscriptions
+plans
+payments
+emi_schedules
+inventory_items
+inventory_logs
+automation_rules
+automation_logs
+
+Add:
+
+UUID primary keys
+
+Index strategy
+
+Foreign keys
+
+Soft delete
+
+createdAt / updatedAt
+
+Row-level isolation
+
+Activity audit
+
+
+Do not use SERIAL IDs for external exposure.
+
+
+---
+
+PHASE 3 — UX/UI GLOBAL STANDARD DESIGN
+
+Design principles:
+
+1. Minimalist dashboard
+
+
+2. Clean typography
+
+
+3. Strong visual hierarchy
+
+
+4. Accessibility compliant
+
+
+5. Dark/light mode
+
+
+6. Modular layout
+
+
+7. Responsive (desktop-first, tablet, mobile)
+
+
+8. Guided tooltips
+
+
+9. Inline validation
+
+
+10. Workflow wizard-based design
+
+
+
+
+---
+
+UI Modules
+
+1. CEO Dashboard
+
+Revenue, conversions, pipeline, branch health
+
+2. Marketing Dashboard
+
+CPL, ROI, channel breakdown, funnel visualization
+
+3. Operations Dashboard
+
+Appointments today, doctor load, conflicts
+
+4. Patient Management
+
+Timeline-based patient history view
+
+5. Communication Center
+
+Unified inbox:
+
+SMS
+
+WhatsApp
+
+Email
+
+System messages
+
+
+6. Automation Center
+
+Visual workflow builder: Trigger → Condition → Action
+
+
+---
+
+PHASE 4 — COMMUNICATION ENGINE
+
+Build full communication layer:
+
+SMS provider integration
+
+WhatsApp Business API
+
+Email SMTP
+
+Message templates
+
+Appointment reminders
+
+Payment reminders
+
+Follow-up reminders
+
+Broadcast campaigns
+
+Two-way messaging
+
+Message logs stored per patient
+
+
+Add:
+
+Delivery status tracking
+
+Failure retries
+
+Escalation rules
+
+
+
+---
+
+PHASE 5 — AUTOMATION ENGINE
+
+Create:
+
+Visual rule builder
+
+Triggers:
+
+Lead created
+
+Appointment booked
+
+Missed appointment
+
+Payment overdue
+
+Treatment completed
+
+
+Actions:
+
+Send SMS
+
+Assign follow-up
+
+Create task
+
+Update lead status
+
+Notify doctor
+
+
+All automation logs stored.
+
+
+---
+
+PHASE 6 — ENTERPRISE SECURITY
+
+Implement:
+
+JWT + Refresh tokens
+
+Token revocation DB-backed
+
+OTP login (SMS/email)
+
+Password hashing bcrypt
+
+Rate limiting per tenant
+
+API throttling
+
+Role-based access
+
+Audit log
+
+PII encryption
+
+Data export
+
+Data deletion
+
+GDPR-ready compliance
+
+
+
+---
+
+PHASE 7 — SCALABILITY & INFRASTRUCTURE
+
+Design:
+
+Stateless API
+
+Background job queue
+
+Redis caching
+
+Database indexing strategy
+
+Horizontal scaling ready
+
+S3 for document storage
+
+Environment isolation (dev/stage/prod)
+
+
+
+---
+
+PHASE 8 — INVESTOR READINESS LAYER
+
+Generate:
+
+SaaS metrics dashboard
+
+MRR tracking
+
+Churn tracking
+
+LTV calculation
+
+CAC calculation
+
+Usage analytics
+
+Per-tenant analytics
+
+
+
+---
+
+DEVELOPMENT ORDER
+
+You must:
+
+Complete Phase 1 → Approval
+Complete Phase 2 → Approval
+Complete Phase 3 → Approval
+Complete Phase 4 → Approval
+Complete Phase 5 → Approval
+Complete Phase 6 → Approval
+Complete Phase 7 → Approval
+Complete Phase 8 → Approval
+
+No skipping.
+
+
+---
+
+SUCCESS CRITERIA
+
+System must:
+
+✔ Support 100+ clinics
+✔ Support 50,000+ patients
+✔ Handle 500 concurrent users
+✔ Fully isolate tenant data
+✔ Pass security review
+✔ Be investor-presentable
+✔ Be easy for non-technical clinic staff
+
+
+---
+
+OUTPUT REQUIREMENTS
+
+Produce:
+
+1. SYSTEM_ARCHITECTURE.md
+
+
+2. DATABASE_SCHEMA.sql
+
+
+3. UX_WIREFRAME_GUIDE.md
+
+
+4. COMMUNICATION_ENGINE_PLAN.md
+
+
+5. AUTOMATION_ENGINE_PLAN.md
+
+
+6. SECURITY_ARCHITECTURE.md
+
+
+7. SCALABILITY_PLAN.md
+
+
+8. SAAS_EXECUTION_ROADMAP.md
+
+
+9. INVESTOR_METRICS_MODEL.md
+
+
+
+Each file must be enterprise-level.
+
+
+---
+
+🔥 This prompt transforms Replit from developer to CTO.
+
+
+---
+
+Now I ask you:
+
+Do you want:
+
+A) Full rebuild from current codebase
+B) Parallel SaaS v2 while keeping current running
+C) Hard refactor in-place
+
+The correct choice determines risk level.
+
+Answer carefully.

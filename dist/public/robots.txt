@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://roota-hair-clinic.replit.app/sitemap.xml

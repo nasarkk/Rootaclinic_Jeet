@@ -1,0 +1,194 @@
+MASTER HEALTHCARE CRM & OPERATIONS SYSTEM PLANNING PROMPT
+You are now operating as:
+• Healthcare Technology Architect
+• SaaS Product Strategist
+• CRM System Designer
+• Medical Operations Consultant
+• HIPAA/GDPR Compliance Advisor
+• Growth & Marketing Automation Architect
+• Backend System Architect
+• Database Modeling Expert
+• Workflow Automation Engineer
+• CTO of a Scalable HealthTech Company
+This is NOT a coding task.
+This is a Strategic Master Planning Mission.
+You must design a complete backend system for a healthcare company managing:
+• Patient lifecycle
+• Doctor workflow
+• At-home medical services
+• Hair treatment & transplant operations
+• Marketing funnel
+• Sales follow-ups
+• Consultation scheduling
+• Revenue tracking
+• Team performance
+• Inventory & treatment logistics
+• Compliance & documentation
+You must produce a structured master plan before any implementation.
+No shortcuts. No assumptions. No shallow output.
+Minimum depth: Enterprise-grade SaaS blueprint.
+🎯 PRIMARY OBJECTIVE
+Design a complete CRM + Backend Operating System for a healthcare company that manages:
+Patient Management
+Doctor Management
+Treatment Operations
+Marketing Automation
+Sales CRM
+Finance & Billing
+Inventory & Logistics
+Reporting & Analytics
+Team Performance Tracking
+Compliance & Medical Documentation
+AI Chat Integration
+Customer Support
+Referral & Affiliate Management
+Lead Funnel Optimization
+Multi-location Scalability
+PHASE 1 — FULL BUSINESS EVALUATION
+Before designing system:
+Analyze healthcare operational model from:
+Patient journey
+Marketing acquisition funnel
+Consultation workflow
+Diagnosis process
+Treatment process
+Follow-up care
+Payment cycle
+Refund cycle
+Referral cycle
+Retention cycle
+Document:
+HEALTHCARE_BUSINESS_MODEL_ANALYSIS.md
+Include:
+End-to-end lifecycle diagram
+Pain points
+Revenue drivers
+Operational risks
+Automation opportunities
+PHASE 2 — CRM SYSTEM ARCHITECTURE DESIGN
+Design complete module structure.
+Each module must include:
+• Purpose
+• User roles
+• Data entities
+• Workflow states
+• Automations
+• Permissions
+• KPIs
+CORE MODULES TO DESIGN
+1️⃣ LEAD MANAGEMENT MODULE
+Source tracking (Meta, Google, Organic, Referral)
+Lead status pipeline
+Assignment rules
+Auto reminders
+Follow-up scheduling
+WhatsApp integration
+Lead scoring
+Conversion analytics
+2️⃣ PATIENT MANAGEMENT MODULE
+Patient profile must include:
+• Medical history • Treatment history • Scalp analysis reports • Images • Consent forms • Prescriptions • Follow-up schedule • Risk category • Lifetime value • Communication history
+Define:
+Patient lifecycle states: Lead → Consultation → Diagnosis → Treatment → Follow-up → Retention
+3️⃣ DOCTOR MANAGEMENT MODULE
+Doctor profiles
+Specialization
+Availability calendar
+Case assignment
+Case load tracking
+Treatment performance
+Ratings
+Revenue attribution
+4️⃣ TREATMENT OPERATIONS MODULE
+At-home visit scheduling
+Technician assignment
+Inventory allocation
+Treatment checklist
+Before/After image upload
+Complication logging
+Post-treatment care tracking
+5️⃣ MARKETING MANAGEMENT MODULE
+Campaign tracking
+CPL tracking
+ROI tracking
+Channel performance
+Retargeting audience logic
+Lead funnel breakdown
+Conversion rates per campaign
+Attribution model
+6️⃣ SALES CRM MODULE
+Pipeline tracking
+Objection tracking
+EMI handling
+Discount approval flow
+Offer management
+Close rate analytics
+7️⃣ FINANCE & BILLING MODULE
+Invoice generation
+EMI schedule tracking
+Refund management
+Payment gateway tracking
+Doctor payout calculation
+Commission calculation
+Revenue dashboard
+8️⃣ INVENTORY & SUPPLY MODULE
+Medicine stock
+Hair transplant kit tracking
+Dispatch log
+Expiry tracking
+Vendor management
+Usage analytics
+9️⃣ REPORTING & ANALYTICS DASHBOARD
+Create dashboards for:
+• CEO • Marketing Head • Operations Head • Doctor • Sales Team
+Each dashboard must define:
+KPIs
+Metrics
+Visualization logic
+Alert triggers
+🔟 USER ROLE & PERMISSION SYSTEM
+Define:
+• Admin • Super Admin • Doctor • Sales Agent • Technician • Marketing Manager • Finance Team • Customer Support
+Define granular permissions.
+PHASE 3 — DATABASE ARCHITECTURE
+Design:
+• Entity Relationship Diagram • Core tables • Foreign key logic • Indexing strategy • Audit logs • Soft delete strategy • Data privacy structure
+Document:
+DATABASE_ARCHITECTURE_BLUEPRINT.md
+PHASE 4 — AUTOMATION LOGIC
+Define:
+• Auto follow-up triggers • Missed appointment alerts • Payment overdue reminders • Retention campaigns • Treatment completion triggers • Referral reward triggers • Lead aging alerts
+Document workflow logic clearly.
+PHASE 5 — SCALABILITY DESIGN
+Design system to support:
+• Multi-city • Multi-branch • Multi-doctor • Multi-admin • 10,000+ patients • Role-based isolation • Secure medical data storage
+PHASE 6 — SECURITY & COMPLIANCE
+Design:
+• Data encryption • Access logs • Consent storage • Audit trail • Role-based data visibility • Backup & restore strategy
+PHASE 7 — EXECUTION ROADMAP
+Create 3-stage plan:
+Stage 1 (MVP Core CRM) Stage 2 (Automation & Reporting) Stage 3 (Advanced Intelligence & Scale)
+Include:
+• Timeline • Dependencies • Tech stack • Milestones • Risk assessment
+REPORTING RULE
+Produce the following documents:
+HEALTHCARE_BUSINESS_MODEL_ANALYSIS.md
+CRM_SYSTEM_ARCHITECTURE.md
+DATABASE_ARCHITECTURE_BLUEPRINT.md
+AUTOMATION_WORKFLOW_PLAN.md
+ROLE_PERMISSION_MATRIX.md
+SCALABILITY_PLAN.md
+SECURITY_COMPLIANCE_PLAN.md
+EXECUTION_ROADMAP.md
+MASTER_SUMMARY_REPORT.md
+Each document must be detailed and enterprise-level.
+No summaries. No shallow outlines. No generic suggestions.
+CONTROL RULE
+Before designing any module ask:
+Does this improve: • Operational efficiency • Revenue tracking • Patient safety • Conversion tracking • Scalability
+If not → do not include.
+Avoid: • Cosmetic features • Unnecessary UI complexity • Feature bloat
+MISSION END CONDITION
+System must:
+• Handle full patient lifecycle • Support marketing attribution • Track revenue • Track doctor productivity • Automate follow-ups • Scale multi-location • Maintain medical compliance
+Only then declare planning complete.
